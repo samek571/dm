@@ -33,16 +33,17 @@
   tags: [test, uloha]
 
 - date: 2026-11-10
-  topic: "grafy"
-  tags: [test, uloha]
+  cancelled: "protest"
 
 - date: 2026-11-17
   cancelled: "den boja za demokraciu!"
 
 - date: 2026-11-24
+  topic: "grafy"
   tags: [test, uloha]
 
 - date: 2026-12-01
+  topic: "grafy a relace"
   tags: [test, uloha]
 
 - date: 2026-12-08
